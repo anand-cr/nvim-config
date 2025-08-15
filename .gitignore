@@ -1,0 +1,22 @@
+# LazyVim cache
+lazy-lock.json
+
+# Neovim cache
+~/.cache/nvim/
+~/.local/share/nvim/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
